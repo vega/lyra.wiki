@@ -16,3 +16,7 @@ Lyra is an interactive environment that enables custom visualization design with
     * [Types](Data-Pipelines#type)
     * [Domain](Data-Pipelines#domain)
     * [Range](Data-Pipelines#range)
+
+### Tutorials
+
+* [Let's Make a Bar Chart](http://vallandingham.me/make_a_barchart_with_lyra.html) by Jim Vallandingham
