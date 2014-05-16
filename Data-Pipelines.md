@@ -22,3 +22,14 @@ Lyra's left hand panel lists data pipelines. A data pipeline allows you to impor
 The current output of the pipeline is always shown in the data table _(D)_. We transpose rows and columns, and paginate data, to make it easier to scan. Green fields are those found in the raw data set while yellow fields are those added subsequently (for example, through data transformations). By default, Lyra adds an `index` field that counts off data records, beginning with `0`. 
 
 Fields can be dragged off the table and dropped over various elements in Lyra to establish data mappings. Viable drop targets include the cyan drop zones that appear on the visualization canvas when you begin dragging, or fields in property inspectors that are marked with a pale dot. 
+
+* [Data Transformations](Data-Transformations#data-transformations)
+  * [Filter](Data-Transformations#filter)
+  * [Sort](Data-Transformations#sort)
+  * [Formula](Data-Transformations#formula)
+  * [Group By](Data-Transformations#group-by)
+  * [Statistics](Data-Transformations#statistics)
+* [Scales](Scales#scales)
+  * [Types](Scales#type)
+  * [Domain](Scales#domain)
+  * [Range](Scales#range)
