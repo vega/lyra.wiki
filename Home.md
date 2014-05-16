@@ -6,12 +6,12 @@ Lyra is an interactive environment that enables custom visualization design with
 
 * [[Data Pipelines|Data-Pipelines]]
   * [Importing Data](Data-Pipelines#import-a-raw-dataset)
-  * [Data Transformations](Data-Pipelines#data-transformations)
-    * [Filter](Data-Pipelines#filter)
-    * [Sort](Data-Pipelines#sort)
-    * [Formula](Data-Pipelines#formula)
-    * [Group By](Data-Pipelines#group-by)
-    * [Statistics](Data-Pipelines#statistics)
+  * [Data Transformations](Data-Transformations#data-transformations)
+    * [Filter](Data-Transformations#filter)
+    * [Sort](Data-Transformations#sort)
+    * [Formula](Data-Transformations#formula)
+    * [Group By](Data-Transformations#group-by)
+    * [Statistics](Data-Transformations#statistics)
   * [Scales](Data-Pipelines#scales)
     * [Types](Data-Pipelines#type)
     * [Domain](Data-Pipelines#domain)
