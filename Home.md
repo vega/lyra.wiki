@@ -23,4 +23,4 @@ Lyra is an interactive environment that enables custom visualization design with
 
 ### Feedback?
 
-Lyra is currently **alpha** software, so beware of bugs! If you experience a bug, please file a [bug report](issues). We would also love to hear how to improve Lyra, and see how it is used. [Send us](issues) any feedback, including links or screenshots of visualizations built with Lyra!
+Lyra is currently **alpha** software, so beware of bugs! If you experience a bug, please file a [bug report](../issues). We would also love to hear how to improve Lyra, and see how it is used. [Send us](../issues) any feedback, including links or screenshots of visualizations built with Lyra!
