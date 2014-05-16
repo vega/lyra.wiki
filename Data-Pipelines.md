@@ -154,3 +154,11 @@ Time scales include `time` and `utc` and have these additional properties:
 * **Clamp**: if checked, data values that lie outside the specified domain are clamped to either the minimum or maximum range value. 
 
 * **Nice**: If a value is chosen from the dropdown, Lyra rounds values in the data domain to the particular time interval for a more human-friendly range value.
+
+### Domain
+
+A scale's domain may either be drawn automatically from a data field (simply drag a field from the table, and drop it over the `Field` property), or may be specified manually. Set the `From` property to `values` and then enter domain values into the texboxes. For ordinal scales, enumerate all the necessary values of the domain. For quantitative scales, it's sufficient to just enter the minimum and maximum values. Lyra will automatically evaluate continuous values between these two. 
+
+### Range
+
+A scale's range can be either set manually (set `From` to `values`) or set to a built-in preset range. These built-in ranges are available for `spatial`, `colors`, `shapes` ranges. Simply select the appropriate range type, and drag the built-in range type. 
