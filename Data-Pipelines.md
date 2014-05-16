@@ -87,4 +87,16 @@ To add a new data transformation to the pipeline, click the `New Transform` butt
       [[imgs/group_dropzone.png]]
     </td>
   </tr>
+
+  <tr>
+    <td width="33%">[[imgs/stats.png]]</td>
+
+    <td>
+      <h3>Statistics</h3>
+
+      <p>Once a <i>group by</i> transformation is applied to a pipeline, a number of aggregate statistics can be calculated for numeric fields over each group separately.</p>
+
+      <p>Once a data field is dragged to a property, hover over it and click the arrow. This displays a popover from which a statistic can be chosen. Lyra currently supports <code>count</code>, <code>min</code>, <code>max</code>, <code>sum</code>, <code>mean</code>, <code>median</code>, <code>variance</code>, and <code>stdev</code>.</p>
+    </td>
+  </tr>
 </table>
