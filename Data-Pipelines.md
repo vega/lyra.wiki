@@ -68,7 +68,7 @@ To add a new data transformation to the pipeline, click the `New Transform` butt
   </tr>
 
   <tr>
-    <td width="33%">[[imgs/group_by.png]]</td>
+    <td width="33%">[[imgs/group_by.png]]<br /><br /><br />[[imgs/group_mark.png]]</td>
 
     <td>
       <h3>Group By</h3>
@@ -86,7 +86,5 @@ To add a new data transformation to the pipeline, click the `New Transform` butt
 
       [[imgs/group_dropzone.png]]
     </td>
-
-    <td width="33%">[[imgs/group_mark.png]]</td>
   </tr>
 </table>
