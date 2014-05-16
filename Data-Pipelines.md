@@ -84,7 +84,7 @@ To add a new data transformation to the pipeline, click the `New Transform` butt
 
       <p>Groups laid out horizontally or vertically can also be created more quickly by dragging a data field over the <i>group dropzones</i> which hug the edge of the current layer.</p>
 
-      [[imgs/group_dropzone.png|width=250]]
+      [[imgs/group_dropzone.png|width=250px]]
     </td>
   </tr>
 
