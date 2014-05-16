@@ -23,13 +23,14 @@ The current output of the pipeline is always shown in the data table _(D)_. We t
 
 Fields can be dragged off the table and dropped over various elements in Lyra to establish data mappings. Viable drop targets include the cyan drop zones that appear on the visualization canvas when you begin dragging, or fields in property inspectors that are marked with a pale dot. 
 
-* [Data Transformations](Data-Transformations#data-transformations)
-  * [Filter](Data-Transformations#filter)
-  * [Sort](Data-Transformations#sort)
-  * [Formula](Data-Transformations#formula)
-  * [Group By](Data-Transformations#group-by)
-  * [Statistics](Data-Transformations#statistics)
-* [Scales](Scales#scales)
-  * [Types](Scales#type)
-  * [Domain](Scales#domain)
-  * [Range](Scales#range)
+## [Data Transformations](Data-Transformations#data-transformations)
+* [Filter](Data-Transformations#filter)
+* [Sort](Data-Transformations#sort)
+* [Formula](Data-Transformations#formula)
+* [Group By](Data-Transformations#group-by)
+* [Statistics](Data-Transformations#statistics)
+
+## [Scales](Scales#scales)
+* [Types](Scales#type)
+* [Domain](Scales#domain)
+* [Range](Scales#range)
