@@ -12,10 +12,10 @@ Lyra is an interactive environment that enables custom visualization design with
     * [Formula](Data-Transformations#formula)
     * [Group By](Data-Transformations#group-by)
     * [Statistics](Data-Transformations#statistics)
-  * [Scales](Data-Pipelines#scales)
-    * [Types](Data-Pipelines#type)
-    * [Domain](Data-Pipelines#domain)
-    * [Range](Data-Pipelines#range)
+  * [Scales](Scales#scales)
+    * [Types](Scales#type)
+    * [Domain](Scales#domain)
+    * [Range](Scales#range)
 
 ### Tutorials
 
