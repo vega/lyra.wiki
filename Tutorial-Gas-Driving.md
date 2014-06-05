@@ -24,7 +24,7 @@ _Figure 2 - Binding 'gas' to y_
 At this point, the points on the line will be set and automatically continuously connected. Adjust the Width property to 3.75 to thicken the line. To keep things clear, we will also relabel the main visualization axes as `X axis` and `Y axis`, and the line as `Miles/Gas Line`
 
 ![](imgs/GasDriving/3.png)
-_'Miles/Gas Line' set_
+_Figure 3 - 'Miles/Gas Line' set_
 
 ### Making the Points 
 
@@ -71,6 +71,7 @@ _Figure 8 - Visualization after axis formatting and scaling_
 The labels are unique to our other marks in that we will need to create a separate data pipeline for them. We will start by creating a new data pipeline (button at the bottom of the Data Pipelines Sidebar) and renaming it `Left Labels`. Import the `gas` dataset that we’ve been using (however for this part we will then need to filter the data to those that need left labels). Click the ‘New Transform’ button below the data table and select `Filter`. Our data table has a row called `side`, which we will now drag into the query bar for filtering. We want to only have data where `side` is equal to "left" so we use a statement like the one shown below. 
 
 ![](imgs/GasDriving/9.png)
+
 _Figure 9 - Filter statement_
 
 Now that our data is filtered down to the points appropriate for a label placed on the left side of the point, we can create a new Text mark by dragging it onto our canvas. Set the fields of text, x, and y using the data from `years`, `miles`, and `gas` respectively by dragging them from the data pipeline and dropping them onto the appropriate drop zones. It will appear at this moment that the Text marks are completely incorrectly placed, but that is because we have not applied the appropriate scaling yet. To synchronize the scaling of our visualization thus far with the scaling of our Left Labels, we will need to drag the scales of our original `Gas` dataset (note, NOT the left labels data pipeline) to the Position section of the Text mark’s properties (See Figure 10).
