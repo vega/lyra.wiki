@@ -11,6 +11,7 @@ This tutorial will demonstrate, step by step, how to recreate the Driving Shifts
 The first step is to import the appropriate data values into our Lyra environment. On the Data Pipelines sidebar, we go to the From Source drop down menu and select the ‘gas’ dataset.
 
 ![](imgs/GasDriving/1.png)
+
 _Figure 1 - Importing Data_
 
 ### Making The Line
@@ -48,6 +49,7 @@ Next we will focus on the settings for the visualization labels and grid lines. 
 ### Setting the Y-Axis Properties 
 
 ![](imgs/GasDriving/6highlights.png)
+
 _Figure 6 - Label and Grid Line settings_
 
 Perform the same actions for the Y-axis as you did for the X-axis. The only major changes are the tick values and the formatting for the tick labels. We will enter 1.50, 2.00, 2.50, and 3.00 as our Y-axis tick values and set the _Format_ as $0.2f ($ sign and a float value up to 2 places past the decimal). At this point, our visualization should look like Figure 7.
