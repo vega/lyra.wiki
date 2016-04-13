@@ -14,7 +14,10 @@ This glosses over some subtleties of implementation but thinking about the appli
 The **Intermediate Application Model** is essential because the redux store contains the most basic raw state objects, but primitive objects instantiated from classes are used to encapsulate business logic. As an example, to make a Rect object:
 
 1. An Add Primitive action is dispatched with data representing a rect mark
-2. The Redux store reducer digests that action and creates a primitive record within the store; the store flags itself as needing a Vega re-parse for the change to be updated.
+2. The Redux store reducer digests that action
+  - The store creates signal records for the presentational values of the Rect mark
+  - The store creates a record for the Rect mark that points at those new signals
+  - The store flags itself as needing a Vega re-parse for the change to be updated.
 3. The store listener sees that a re-parse has been requested, and instantiates the new Rect mark _instance_, which is stored in a private, ID-keyed dictionary within the model file
 4. With mark synchronization complete, the store listener goes on to request a _model_ re-parse: the model serializes itself into a Vega spec object, and uses that spec to create a new Vega view
 5. The new Vega view is rendered in the document, and the visualization now visibly includes the new Rect mark.
@@ -43,3 +46,13 @@ To update a non-visual property of that rect mark, *e.g.* its `name` property:
   1. Component updates the Rect mark _instance_ directly
   2. Component dispatches an action to the store with the new name
   3. UI elements which derive value from the store update
+
+To bind data to a mark:
+
+1. The user drags a data field and drops it over a mark's channel
+2. The DataTable component calls a method on the Rect mark _instance_ to bind the provided data to the property represented by that channel
+3. That method called by the DataTable (defined in the rules subdirectory) determines what scales, axes etc need to be created
+  - Currently these axes, scales and such are instantiated directly within the rules, and it is up to the rules code to make sure the references get set appropriately
+  - Long-term those should be created by dispatching actions to the store, and the reducers would shoulder some of the burden of tying the values together
+4. Actions are dispatched from the rules code to update the relevant mark properties to point at the new datasource, scales, etc
+5. The view is flagged as invalid by the reducer, and the Model is used to update the Rect _instance_ and re-render the vega view as in the "Add Mark" example
