@@ -1,23 +1,23 @@
 <table>
-  <tr>
-    <td width="40%">[[imgs/scale.png]]</td>
+<tr>
+<td width="40%">[[imgs/scale.png]]</td>
 
-    <td>
-      <p>Scales are a crucial building block in visualization design: they transform a <i>domain</i> of data values into a <i>range</i> of visual values (pixels, colors, sizes, shapes, etc.). </p>
+<td>
+<p>Scales are a crucial building block in visualization design: they transform a <i>domain</i> of data values into a <i>range</i> of visual values (pixels, colors, sizes, shapes, etc.). </p>
 
-      <p>When a data field is dropped over a mark property, Lyra tries to automatically infer a scale:</p>
+<p>When a data field is dropped over a mark property, Lyra tries to automatically infer a scale:</p>
 
-      <ol>
-        <li>If a related property already uses a scale, Lyra reuses it. For example, if a rect mark's X <code>Start</code> property uses a scale named <code>A</code>, dropping a field over the mark's <code>Width</code> property will reuse the <code>A</code> scale.</li>
+<ol>
+<li>If a related property already uses a scale, Lyra reuses it. For example, if a rect mark's X <code>Start</code> property uses a scale named <code>A</code>, dropping a field over the mark's <code>Width</code> property will reuse the <code>A</code> scale.</li>
 
-        <li>Otherwise, Lyra looks to find an existing scale in the data pipeline with the dragged data field as its domain and a range that corresponds to the property type. For example, if field <code>B</code> was dropped over a mark's <code>Fill Color</code> property, Lyra will look to see if there's a color scale in the current pipeline whose domain is <code>B</code>. </li>
+<li>Otherwise, Lyra looks to find an existing scale in the data pipeline with the dragged data field as its domain and a range that corresponds to the property type. For example, if field <code>B</code> was dropped over a mark's <code>Fill Color</code> property, Lyra will look to see if there's a color scale in the current pipeline whose domain is <code>B</code>. </li>
 
-        <li>If it's not able to find an existing scale to reuse, Lyra creates a new scale automatically. The dragged field is set to the scale's domain, and the range uses a preset value dependent on the mark property the field was dropped over. This new scale will be listed under the <code>Scales</code> header of the pipeline. </li>
-      </ol>
+<li>If it's not able to find an existing scale to reuse, Lyra creates a new scale automatically. The dragged field is set to the scale's domain, and the range uses a preset value dependent on the mark property the field was dropped over. This new scale will be listed under the <code>Scales</code> header of the pipeline. </li>
+</ol>
 
-      <p>Scales can also be created manually by clicking the <code>+</code> button under the data pipeline's <code>Scales</code> header, and any scales listed can be dragged and dropped to mark properties. </p>
-    </td>
-  </tr>
+<p>Scales can also be created manually by clicking the <code>+</code> button under the data pipeline's <code>Scales</code> header, and any scales listed can be dragged and dropped to mark properties. </p>
+</td>
+</tr>
 </table>
 
 ### Type
