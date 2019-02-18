@@ -1,4 +1,4 @@
-The key components of Lyra's architecture are [Redux](redux.js.org), which is used to define a data store to hold the entire Lyra application state; and [Vega](http://vega.github.io/), which is rendered from that Lyra application state to provide the visual end product.
+The key components of Lyra's architecture are [Redux](http://redux.js.org), which is used to define a data store to hold the entire Lyra application state; and [Vega](http://vega.github.io/), which is rendered from that Lyra application state to provide the visual end product.
 
 There exists an intermediate Lyra application model (`js/model/index.js`) which serves as a bridge between these two: the model file defines ID-keyed dictionaries for different types of primitive, 
 
